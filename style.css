@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Syne;
+}
+body{
+    background-color: #F5F4EF;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: #F5F4EF;
+}
+ul{
+    list-style-type: none;
+    display: flex;
+    gap: 25px;
+    color: #888888;
+}
+button{
+    background-color: #C8F544;
+    border: 0;
+    padding: 10px;
+    cursor: pointer ;
+}
+.first{
+    padding-top: 50px;
+}
+.two{
+    background-image: url(photo-1507003211169-0a1dd7228f2d.jfif);
+    background-size: contain;
+    background-repeat: no-repeat;
+    align-content: flex-end;
+    padding-bottom: 10px;
+}
+.center{
+    display: flex;
+}
+.project{
+    display: flex;
+    padding: 10px;
+    gap: 40px;
+
+}
+.img1,.img2{
+    background-color: white;
+    text-align: center;
+    height: fit-content;
+    width: 100%;
+    padding-bottom: 20px;
+}
+img{
+    height: 300px;
+    width: 100%;
+}
+footer{
+    padding-top: 20px;
+    text-align: center;
+    background-color: black;
+    color: white;
+}
+.first,.two{
+    height: 500px;
+    text-align: center;
+    flex: 1;
+}
+.skill{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.box{
+    padding: 30px;
+}
+.available{
+    background-color: #C8F544;
+    width: max-content;
+    padding: 10px;
+}
+.react,.node,.type,.python,.docker,.post,.git,.figma{
+    color: white;
+    background-color: black;
+    width: max-content;
+    padding: 10px;
+}
